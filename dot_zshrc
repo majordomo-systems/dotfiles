@@ -132,7 +132,7 @@ alias ga='git add .'
 alias gb='git branch'
 alias gc='git commit'
 alias gd='git diff'
-alias go='git checkout'
+alias gco='git checkout'
 alias gk='gitk --all&'
 alias gx='gitx --all'
 
@@ -210,9 +210,17 @@ HISTTIMEFORMAT="%Y-%m-%d %T "
 HISTCONTROL=ignoreboth
 
 source ~/.config/zsh-plugins/sudo/sudo.plugin.zsh
-# source ~/.config/zsh-plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
+source ~/.config/zsh-plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 # source ~/.config/zsh-plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
 
+
+# Added by Antigravity
+export PATH="/Users/guruguhan/.antigravity/antigravity/bin:$PATH"
+
+# Added by Antigravity
+export PATH="/Users/guruguhan/.antigravity/antigravity/bin:$PATH"
+
+export PATH="$HOME/.local/bin:$PATH"
 
 # >>> atuin >>>
 # Searchable shell history on Ctrl-R. Loaded last so it wins Ctrl-R over fzf.
