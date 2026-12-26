@@ -213,3 +213,13 @@ source ~/.config/zsh-plugins/sudo/sudo.plugin.zsh
 # source ~/.config/zsh-plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
 # source ~/.config/zsh-plugins/zsh-autocomplete/zsh-autocomplete.plugin.zsh
 
+
+# >>> atuin >>>
+# Searchable shell history on Ctrl-R. Loaded last so it wins Ctrl-R over fzf.
+# Remove this block to turn it off. Notes: ~/.config/ai-development/ATUIN_OPENSPEC.md
+if [[ -o interactive ]] && (( $+commands[atuin] )); then
+  eval "$(atuin init zsh)"
+  # Keep the usual suggestions first and use Atuin only when they find nothing.
+  ZSH_AUTOSUGGEST_STRATEGY=(history atuin)
+fi
+# <<< atuin <<<
